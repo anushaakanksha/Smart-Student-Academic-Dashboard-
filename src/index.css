@@ -1,0 +1,6 @@
+*{box-sizing:border-box}
+:root{font-family:Inter,'Segoe UI',Roboto,Arial,sans-serif;font-synthesis:none;text-rendering:optimizeLegibility;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;font-weight:400;color:#202638;background:#f7f8fc;font-smooth:always}
+html,body,#root{min-width:320px;min-height:100%;margin:0}
+body{min-height:100vh}
+button,input{font:inherit}
+button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #aa9ef2;outline-offset:2px}
